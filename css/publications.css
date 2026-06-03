@@ -1,0 +1,750 @@
+﻿/* =========================
+   Publications Page
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.publications-page {
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      rgba(var(--color-accent-rgb), 0.12),
+      transparent 34%
+    ),
+    linear-gradient(180deg, var(--color-bg) 0%, var(--color-surface) 48%, var(--color-bg) 100%);
+  color: var(--color-ink);
+  overflow: hidden;
+}
+
+.pub-hero {
+  min-height: 170px;
+  background: linear-gradient(
+    90deg,
+    rgba(var(--color-surface-rgb), 0.98) 0%,
+    rgba(var(--color-surface-rgb), 0.86) 45%,
+    rgba(var(--color-surface-rgb), 0.5) 100%
+  );
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(var(--color-ink-rgb), 0.08);
+}
+
+.pub-hero-inner,
+.feature-section,
+.pub-summary,
+.full-publication-section {
+  width: min(1180px, calc(100% - 48px));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pub-hero h1 {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: "Noto Serif TC", "Times New Roman", serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.pub-kicker,
+.pub-hero p {
+  margin: 8px 0 0;
+  color: var(--color-brand);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+}
+
+/* =========================
+   Feature Article
+========================= */
+
+.feature-section {
+  margin-top: 36px;
+  margin-bottom: 48px;
+}
+
+.section-title {
+  margin-bottom: 24px;
+}
+
+.section-title h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+}
+
+.section-title span {
+  display: block;
+  width: 58px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--color-brand);
+}
+
+.feature-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.timeline-center-line,
+.timeline-item::before {
+  display: none;
+}
+
+.timeline-item,
+.timeline-left,
+.timeline-right,
+.timeline-item-feature {
+  position: relative;
+  grid-column: auto;
+}
+
+.timeline-item-feature {
+  grid-column: 1 / -1;
+}
+
+.timeline-card,
+.feature-card {
+  width: 100%;
+  min-height: 210px;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 22px;
+  align-items: center;
+  padding: 22px 24px;
+  background: rgba(var(--color-surface-rgb), 0.95);
+  border: 1px solid rgba(var(--color-brand-rgb), 0.13);
+  border-radius: 12px;
+  box-shadow: 0 16px 35px rgba(var(--color-ink-rgb), 0.08);
+}
+
+.timeline-right .timeline-card {
+  grid-template-columns: 1fr 180px;
+}
+
+.feature-card-large {
+  min-height: 210px;
+  display: grid;
+  grid-template-columns: 1fr 430px;
+  gap: 30px;
+  align-items: center;
+  padding: 30px 34px;
+  background: linear-gradient(
+    135deg,
+    rgba(var(--color-accent-rgb), 0.10) 0%,
+    rgba(var(--color-surface-rgb), 0.96) 100%
+  );
+}
+
+.feature-text {
+  min-width: 0;
+}
+
+.feature-year {
+  margin: 0 0 10px;
+  color: var(--color-brand);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.feature-text h3 {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: Georgia, "Times New Roman", "Noto Serif TC", serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.feature-card-large h3 {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.feature-text h3 a,
+.publication-list a {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.feature-text h3 a:hover,
+.publication-list a:hover {
+  color: var(--color-brand);
+}
+
+.feature-journal {
+  margin: 8px 0 0;
+  color: var(--color-brand);
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.feature-card-large .feature-journal {
+  font-size: 15px;
+}
+
+.feature-image {
+  width: 100%;
+}
+
+.feature-image img {
+  display: block;
+  width: 100%;
+  height: 118px;
+  object-fit: contain;
+  background: var(--color-surface);
+  border: 1px solid rgba(var(--color-brand-rgb), 0.12);
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(var(--color-ink-rgb), 0.09);
+}
+
+.feature-card-large .feature-image img {
+  height: 150px;
+}
+
+/* =========================
+   Summary Cards
+========================= */
+
+.pub-summary {
+  margin-top: 0;
+  margin-bottom: 70px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.summary-card {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 24px 22px;
+  background: rgba(var(--color-surface-rgb), 0.94);
+  border: 1px solid rgba(var(--color-brand-rgb), 0.14);
+  border-radius: 12px;
+  box-shadow: 0 16px 35px rgba(var(--color-ink-rgb), 0.08);
+  text-decoration: none;
+}
+
+.summary-card-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: default;
+}
+
+.summary-header {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 12px;
+  margin-bottom: 0;
+  border-bottom: 1px solid rgba(var(--color-brand-rgb), 0.26);
+}
+
+.summary-header::after {
+  display: none;
+}
+
+.summary-header > div {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.summary-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: var(--color-brand);
+  border: 1px solid rgba(var(--color-brand-rgb), 0.45);
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.summary-header h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: "Noto Serif TC", Georgia, serif;
+  font-size: 24px;
+  letter-spacing: 0.12em;
+}
+
+.summary-arrow {
+  display: none;
+}
+
+.summary-link,
+.summary-button {
+  width: fit-content;
+  display: block;
+  padding: 8px 16px;
+  color: var(--color-brand);
+  background: transparent;
+  border: 1px solid rgba(var(--color-brand-rgb), 0.65);
+  border-radius: 6px;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.summary-link:hover {
+  background: var(--color-brand);
+  color: var(--color-surface);
+}
+
+.summary-top-link {
+  flex: 0 0 auto;
+  min-width: 150px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.summary-button:hover {
+  background: transparent;
+  color: var(--color-brand);
+}
+
+
+.summary-years {
+  flex: 1;
+  min-height: 128px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  margin: 0;
+  padding: 18px 8px 10px;
+  text-align: center;
+}
+
+.summary-years div {
+  min-height: 74px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid rgba(var(--color-brand-rgb), 0.16);
+}
+
+.summary-years div:last-child {
+  border-right: none;
+  transform: translateX(16px);
+}
+
+.summary-years strong,
+.summary-years span {
+  display: block;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+}
+
+.summary-years strong {
+  margin-bottom: 8px;
+  color: var(--color-ink);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.summary-years span {
+  color: var(--color-ink);
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+
+.patent-stats {
+  flex: 1;
+  min-height: 128px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  margin: 0;
+  padding: 18px 8px 10px;
+  text-align: center;
+}
+
+.patent-stats div {
+  min-height: 74px;
+  display: grid;
+  grid-template-rows: auto auto;
+  align-content: center;
+  justify-items: center;
+  row-gap: 10px;
+}
+
+.patent-stats div:first-child {
+  border-right: 1px solid rgba(var(--color-brand-rgb), 0.16);
+}
+
+.patent-stats span {
+  display: block;
+  margin: 0;
+  color: var(--color-ink);
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.patent-stats strong {
+  display: inline;
+  color: var(--color-brand);
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.patent-stats small {
+  display: inline;
+  margin-left: 4px;
+  color: var(--color-ink);
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.patent-stats strong + small {
+  vertical-align: baseline;
+}
+
+
+.patent-overview {
+  display: none;
+}
+
+/* =========================
+   Full Publication / Patent Sections
+========================= */
+
+.full-publication-section {
+  margin-bottom: 70px;
+  scroll-margin-top: 90px;
+}
+
+.full-section-title {
+  margin-bottom: 22px;
+  padding-left: 18px;
+  border-left: 4px solid var(--color-brand);
+}
+
+.full-section-title p {
+  margin: 0 0 6px;
+  color: var(--color-brand);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.full-section-title h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: "Noto Serif TC", Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: 0.08em;
+}
+
+.publication-accordion {
+  display: grid;
+  gap: 14px;
+}
+
+.year-block {
+  overflow: hidden;
+  background: rgba(var(--color-surface-rgb), 0.96);
+  border: 1px solid rgba(var(--color-brand-rgb), 0.14);
+  border-radius: 12px;
+  box-shadow: 0 14px 30px rgba(var(--color-ink-rgb), 0.07);
+}
+
+.year-block summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 22px;
+  color: var(--color-ink);
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+}
+
+.year-block summary::-webkit-details-marker {
+  display: none;
+}
+
+.year-block summary::after {
+  content: "+";
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: var(--color-brand);
+  border: 1px solid rgba(var(--color-brand-rgb), 0.35);
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.year-block[open] summary {
+  background: linear-gradient(
+    90deg,
+    rgba(var(--color-accent-rgb), 0.10) 0%,
+    rgba(var(--color-surface-rgb), 0.96) 100%
+  );
+  border-bottom-color: rgba(var(--color-brand-rgb), 0.12);
+}
+
+.year-block[open] summary::after {
+  content: "-";
+  background: var(--color-brand);
+  color: var(--color-surface);
+}
+
+.year-block:not([open]) summary {
+  border-bottom-color: transparent;
+}
+
+.year-block summary span {
+  color: var(--color-ink);
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.year-block summary small {
+  margin-left: auto;
+  padding: 5px 12px;
+  color: var(--color-brand);
+  background: rgba(var(--color-brand-rgb), 0.08);
+  border-radius: 999px;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.publication-list {
+  margin: 0;
+  padding: 18px 24px 22px 48px;
+  display: grid;
+  gap: 16px;
+}
+
+.publication-list li {
+  padding-left: 6px;
+}
+
+.publication-list li::marker {
+  color: var(--color-brand);
+  font-weight: 700;
+}
+
+.publication-list a {
+  font-family: Georgia, "Times New Roman", "Noto Serif TC", serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.publication-list p {
+  margin: 5px 0 0;
+  color: var(--color-muted);
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.publication-list em,
+.publication-list strong {
+  color: var(--color-brand);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.patent-list a {
+  display: inline-block;
+  min-width: 150px;
+  color: var(--color-brand);
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 1000px) {
+  .feature-timeline,
+  .pub-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-item-feature {
+    grid-column: auto;
+  }
+
+  .timeline-card,
+  .feature-card,
+  .feature-card-large,
+  .timeline-right .timeline-card {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-image img,
+  .feature-card-large .feature-image img {
+    height: auto;
+    max-height: 220px;
+  }
+}
+
+@media (max-width: 700px) {
+  .summary-card {
+    min-height: auto;
+  }
+
+  .summary-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .summary-top-link {
+    width: fit-content;
+  }
+
+  .summary-years {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .summary-years div:nth-child(2) {
+    border-right: none;
+  }
+
+  .summary-years div:last-child {
+    transform: none;
+  }
+
+  .patent-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .patent-stats div:first-child {
+    border-right: none;
+    border-bottom: 1px solid rgba(var(--color-brand-rgb), 0.16);
+    padding-bottom: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .pub-hero-inner,
+  .feature-section,
+  .pub-summary,
+  .full-publication-section {
+    width: min(100% - 32px, 1180px);
+  }
+
+  .pub-hero {
+    min-height: 140px;
+  }
+
+  .pub-hero h1 {
+    font-size: 34px;
+  }
+
+  .pub-kicker,
+  .pub-hero p {
+    font-size: 14px;
+  }
+
+  .feature-section {
+    margin-top: 28px;
+  }
+
+  .section-title h2 {
+    font-size: 32px;
+  }
+
+  .timeline-card,
+  .feature-card,
+  .feature-card-large {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .year-block summary {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .year-block summary span {
+    font-size: 22px;
+  }
+
+  .year-block summary small {
+    margin-left: 0;
+  }
+
+  .publication-list {
+    padding: 16px 20px 20px 34px;
+  }
+
+  .publication-list a {
+    font-size: 15px;
+  }
+
+  .publication-list p {
+    font-size: 13px;
+  }
+
+  .patent-stats strong {
+    font-size: 28px;
+  }
+}
+
+.patent-code {
+  display: inline-block;
+  min-width: 150px;
+  color: var(--color-brand);
+  font-family: Georgia, "Times New Roman", "Noto Serif TC", serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.55;
+  text-decoration: none;
+  cursor: default;
+}
+

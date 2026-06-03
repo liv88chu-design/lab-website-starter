@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>實驗室成員 | 陽明交大液晶實驗室</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/homepage.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/member.css" />
+
+    <style>
+      /* 讓成員卡片底部資訊區可以放右下角信箱小圖示 */
+      .member-card .member-info {
+        position: relative;
+        align-items: flex-start;
+        padding-right: 42px;
+      }
+
+      .member-card .member-actions {
+        position: absolute;
+        right: 16px;
+        bottom: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .member-card .member-email {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 26px;
+        height: 26px;
+        color: #111827;
+        text-decoration: none;
+        transition:
+          transform 0.2s ease,
+          color 0.2s ease;
+      }
+
+      .member-card .member-email:hover {
+        color: #2563eb;
+        transform: translateY(-2px);
+      }
+
+      .member-card .member-email svg {
+        width: 24px;
+        height: 24px;
+        stroke: currentColor;
+        stroke-width: 2.2;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="brand" href="index.html"
+        ><span class="logo-frame"
+          ><img
+            class="site-logo"
+            src="images/logo2_transparent.png"
+            alt="LC Lab logo"
+        /></span>
+        <div>
+          <strong>陽明交大液晶實驗室</strong
+          ><span>Liquid Crystal Laboratory</span>
+        </div></a
+      >
+      <nav class="nav-links">
+        <a href="index.html">關於我們</a
+        ><a class="active" href="members.html">實驗室成員</a
+        ><a href="research.html">研究方向</a
+        ><a href="publications.html">著作發表</a>
+        <div class="language-menu">
+          <button class="language-button" type="button">Language</button>
+          <div class="language-dropdown">
+            <a href="members.html">中文</a><a href="members-en.html">English</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="page-main members-page">
+      <section class="members-hero">
+        <div class="members-hero-content">
+          <h1>實驗室成員</h1>
+          <p>
+            液晶實驗室由指導教授、研究生、專題生與畢業校友組成，致力於液晶光電元件、光學物理與顯示應用研究。
+          </p>
+        </div>
+      </section>
+      <section class="members-section">
+        <div class="professor-layout">
+          <section class="professor-column">
+            <h2 class="member-section-title">指導教授</h2>
+            <div class="professor-card">
+              <img
+                src="images/member/yilin.jpg"
+                alt="林怡欣 教授"
+                onerror="this.src = 'images/member-placeholder.svg'"
+              />
+              <div class="professor-info">
+                <div class="professor-title-row">
+                  <h3>林怡欣 教授</h3>
+                  <a
+                    class="professor-cv-link"
+                    href="https://drive.google.com/file/d/1kxVY0E_5Q5lMz3YFaKlFz0IP2c1OAL1u/view"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >簡歷</a
+                  >
+                </div>
+                <div class="profile-table">
+                  <div class="professor-contact-grid">
+                    <div>
+                      <div class="profile-row">
+                        <span>聯絡電話</span>
+                        <p>03-5712121 ext 56376</p>
+                      </div>
+                      <div class="profile-row">
+                        <span>傳真</span>
+                        <p>03-5716631</p>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="profile-row">
+                        <span>Email</span>
+                        <p class="email-list">
+                          <a href="mailto:yilin@nycu.edu.tw"
+                            >yilin@nycu.edu.tw</a
+                          ><a href="mailto:yilin@mail.nctu.edu.tw"
+                            >yilin@mail.nctu.edu.tw</a
+                          >
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="profile-row">
+                    <span>職稱</span>
+                    <p>特聘教授</p>
+                  </div>
+                  <div class="profile-row">
+                    <span>研究領域</span>
+                    <p>跨領域光電科學</p>
+                  </div>
+                  <div class="profile-row">
+                    <span>研究專長</span>
+                    <p>液晶光電元件、液晶光學與液晶物理</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="professor-column">
+            <h2 class="member-section-title">榮譽退休教授</h2>
+            <div class="professor-card">
+              <img
+                src="images/member/shuhchen.png"
+                alt="陳淑真 教授"
+                onerror="this.src = 'images/member-placeholder.svg'"
+              />
+              <div class="professor-info">
+                <h3>陳淑真 教授</h3>
+                <div class="profile-table">
+                  <div class="profile-row">
+                    <span>聯絡電話</span>
+                    <p>03-5712121 ext 56388</p>
+                  </div>
+                  <div class="profile-row">
+                    <span>傳真</span>
+                    <p>03-5716631</p>
+                  </div>
+                  <div class="profile-row">
+                    <span>Email</span>
+                    <p>
+                      <a href="mailto:shuhchen@mail.nctu.edu.tw"
+                        >shuhchen@mail.nctu.edu.tw</a
+                      >
+                    </p>
+                  </div>
+                  <div class="profile-row">
+                    <span>研究專長</span>
+                    <p>液晶、非線性光學、液晶顯示器</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <h2 class="member-section-title">博士生</h2>
+        <div class="member-grid">
+          <div class="member-card">
+            <img
+              src="images/member/Wei-Cheng Cheng.png"
+              alt="鄭偉成"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">鄭偉成</p>
+                <p class="member-name-en">Wei-Cheng Cheng</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:weicheng.dop09g@nctu.edu.tw"
+                  aria-label="Email 鄭偉成"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Chang-Nien Mao.png"
+              alt="毛章年"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">毛章年</p>
+                <p class="member-name-en">Chang-Nien Mao</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:changnien.ee09@nycu.edu.tw"
+                  aria-label="Email 毛章年"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Wen-Sung Kuo.png"
+              alt="郭文松"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">郭文松</p>
+                <p class="member-name-en">Wen-Sung Kuo</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:logimatrix.eo07g@nctu.edu.tw"
+                  aria-label="Email 郭文松"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Seok-Lyul Lee.png"
+              alt="李錫烈"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">李錫烈</p>
+                <p class="member-name-en">Seok-Lyul Lee</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:logimatrix.eo07g@nctu.edu.tw"
+                  aria-label="Email 李錫烈"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Ting-Wei Huang.jpg"
+              alt="黃葶芛"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">黃葶芛</p>
+                <p class="member-name-en">Ting-Wei Huang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:joyceyaaaa.c@nycu.edu.tw"
+                  aria-label="Email 黃葶芛"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Hao-Hsin Huan.jpg"
+              alt="黃浩鑫"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">黃浩鑫</p>
+                <p class="member-name-en">Hao-Hsin Huan</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:simonhuang.dop09g@nctu.edu.tw"
+                  aria-label="Email 黃浩鑫"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h2 class="member-section-title">碩士生</h2>
+        <div class="member-grid">
+          <div class="member-card">
+            <img
+              src="images/member/Wei-Hsiang Jen.jpg"
+              alt="任瑋翔"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">任瑋翔</p>
+                <p class="member-name-en">Wei-Hsiang Jen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:WHJen.ee10@nycu.edu.tw"
+                  aria-label="Email 任瑋翔"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Yun-Ping Chang.jpg"
+              alt="張允平"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">張允平</p>
+                <p class="member-name-en">Yun-Ping Chang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:iamblackestguy@gmail.com"
+                  aria-label="Email 張允平"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Xin-Cheng Lin.jpg"
+              alt="林昕呈"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">林昕呈</p>
+                <p class="member-name-en">Xin-Cheng Lin</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:xin312514100.ee12@nycu.edu.com"
+                  aria-label="Email 林昕呈"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Yu-Yang Wei.jpg"
+              alt="魏語昜"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">魏語昜</p>
+                <p class="member-name-en">Yu-Yang Wei</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:d21823985.ee12@nycu.edu.tw"
+                  aria-label="Email 魏語昜"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card">
+            <img
+              src="images/member/Chun-Lin Chen.png"
+              alt="陳俊霖"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">陳俊霖</p>
+                <p class="member-name-en">Chun-Lin Chen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:jimmy55776.ee13@nycu.edu.tw"
+                  aria-label="Email 陳俊霖"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h2 class="member-section-title">畢業校友</h2>
+        <div class="member-grid alumni-photo-grid">
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Hung-Chun Lin.jpg"
+              alt="林鴻鈞 博士12"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">林鴻鈞 博士12</p>
+                <p class="member-name-en">Dr. Hung-Chun Lin</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:chalumeau.di95g@nctu.edu.tw"
+                  aria-label="Email 林鴻鈞 博士12"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Yu-Shih Tsou.jpg"
+              alt="鄒雨蓁 博士13"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">鄒雨蓁 博士13</p>
+                <p class="member-name-en">Dr. Yu-Shih Tsou</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:convince.eo98g@g2.nctu.edu.tw"
+                  aria-label="Email 鄒雨蓁 博士13"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Hung-Shan Chen.jpg"
+              alt="陳宏杉 博士16"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">陳宏杉 博士16</p>
+                <p class="member-name-en">Dr. Hung-Shan Chen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:convince.eo98g@g2.nctu.edu.tw"
+                  aria-label="Email 陳宏杉 博士16"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Yu-Jen Wang.jpg"
+              alt="王昱人 博士20"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">王昱人 博士20</p>
+                <p class="member-name-en">Dr. Yu-Jen Wang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:wangyujen.eo02g@g2.nctu.edu.tw"
+                  aria-label="Email 王昱人 博士20"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Chia-Ming Chang.jpg"
+              alt="張家銘 博士20"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">張家銘 博士20</p>
+                <p class="member-name-en">Dr. Chia-Ming Chang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:mikechang.eo02g@g2.nctu.edu.tw"
+                  aria-label="Email 張家銘 博士20"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Jhih-Ming Yang.jpg"
+              alt="楊智明"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">楊智明</p>
+                <p class="member-name-en">Jhih-Ming Yang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:Cm.Yang@chimei-innolux.com"
+                  aria-label="Email 楊智明"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Ching-Hua Hung.jpg"
+              alt="洪慶華"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">洪慶華</p>
+                <p class="member-name-en">Ching-Hua Hung</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:Chinghua.Hung@chimei-innolux.com"
+                  aria-label="Email 洪慶華"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Hao-Ren Lo.jpg"
+              alt="羅浩仁"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">羅浩仁</p>
+                <p class="member-name-en">Hao-Ren Lo</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:fantasyxx12@gmail.com"
+                  aria-label="Email 羅浩仁"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Wei-Chih Lin.jpg"
+              alt="林威志"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">林威志</p>
+                <p class="member-name-en">Wei-Chih Lin</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:wesley.eo96g@nctu.edu.tw"
+                  aria-label="Email 林威志"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Wei-Hung Tsai.jpg"
+              alt="蔡維鴻"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">蔡維鴻</p>
+                <p class="member-name-en">Wei-Hung Tsai</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:z3824272@hotmail.com"
+                  aria-label="Email 蔡維鴻"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Chin-Lin Chen.jpg"
+              alt="陳志霖"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">陳志霖</p>
+                <p class="member-name-en">Chin-Lin Chen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:z3824272@hotmail.com"
+                  aria-label="Email 陳志霖"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Ting-Yu Chu.jpg"
+              alt="朱庭妤"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">朱庭妤</p>
+                <p class="member-name-en">Ting-Yu Chu</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:maroch1225@hotmail.com"
+                  aria-label="Email 朱庭妤"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Tsung-Han Chiang.jpg"
+              alt="江宗翰"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">江宗翰</p>
+                <p class="member-name-en">Tsung-Han Chiang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:jchiang.tw@gmail.com"
+                  aria-label="Email 江宗翰"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Chun-Hung Wu.jpg"
+              alt="吳俊宏"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">吳俊宏</p>
+                <p class="member-name-en">Chun-Hung Wu</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:foxymonkey@hotmail.com"
+                  aria-label="Email 吳俊宏"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Wei-Lin Chu.jpg"
+              alt="朱為麟"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">朱為麟</p>
+                <p class="member-name-en">Wei-Lin Chu</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:willycool3@yahoo.com"
+                  aria-label="Email 朱為麟"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Ming-Syuan Chen.jpg"
+              alt="陳明萱"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">陳明萱</p>
+                <p class="member-name-en">Ming-Syuan Chen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:m_channys@hotmail.com"
+                  aria-label="Email 陳明萱"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Kai-Han Chang.jpg"
+              alt="張凱涵"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">張凱涵</p>
+                <p class="member-name-en">Kai-Han Chang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:wouldrather.eecs96@g2.nctu.edu.tw"
+                  aria-label="Email 張凱涵"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Hung-Yuan Chen.jpg"
+              alt="陳鴻遠"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">陳鴻遠</p>
+                <p class="member-name-en">Hung-Yuan Chen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:bigeyes312@yahoo.com.tw"
+                  aria-label="Email 陳鴻遠"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Michael Chen.jpg"
+              alt="陳彥蓁"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">陳彥蓁</p>
+                <p class="member-name-en">Michael Chen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:michael790405@gmail.com"
+                  aria-label="Email 陳彥蓁"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Po-Ju Chen.jpg"
+              alt="陳柏儒"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">陳柏儒</p>
+                <p class="member-name-en">Po-Ju Chen</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:willchen9714@gmail.com"
+                  aria-label="Email 陳柏儒"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Hsin-Ju Su.jpg"
+              alt="蘇欣儒"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">蘇欣儒</p>
+                <p class="member-name-en">Hsin-Ju Su</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:mamieee@gmail.com"
+                  aria-label="Email 蘇欣儒"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Shih-Ya Ni.jpg"
+              alt="倪詩雅"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">倪詩雅</p>
+                <p class="member-name-en">Shih-Ya Ni</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:nowrnos@yahoo.com.tw"
+                  aria-label="Email 倪詩雅"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Jing-Yi Wang.jpg"
+              alt="王瀞儀"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">王瀞儀</p>
+                <p class="member-name-en">Jing-Yi Wang</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:enjoyce1114@gmail.com"
+                  aria-label="Email 王瀞儀"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Chen-Han Lin.jpg"
+              alt="林承翰"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">林承翰</p>
+                <p class="member-name-en">Chen-Han Lin</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:g831125@gmail.com"
+                  aria-label="Email 林承翰"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Pei-Cih Lin.jpg"
+              alt="林珮慈"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">林珮慈</p>
+                <p class="member-name-en">Pei-Cih Lin</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:caexpo6920@gmail.com"
+                  aria-label="Email 林珮慈"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Ming-Long Lee.jpg"
+              alt="李明龍"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">李明龍</p>
+                <p class="member-name-en">Ming-Long Lee</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:tommy4656@yahoo.com.tw"
+                  aria-label="Email 李明龍"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Guo-Lin Hu.jpg"
+              alt="胡國琳"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">胡國琳</p>
+                <p class="member-name-en">Guo-Lin Hu</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:gor84225@gmail.com"
+                  aria-label="Email 胡國琳"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Huai-An Hsieh.jpg"
+              alt="謝懷安"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">謝懷安</p>
+                <p class="member-name-en">Huai-An Hsieh</p>
+              </div>
+              <div class="member-actions"></div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Chun-Ping Lin.jpg"
+              alt="林峻平"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">林峻平</p>
+                <p class="member-name-en">Chun-Ping Lin</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:jympin65@gmail.com"
+                  aria-label="Email 林峻平"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="member-card alumni-photo-card">
+            <img
+              src="images/member/Yi-Siang Tsai.jpg"
+              alt="蔡易翔"
+              onerror="this.src = 'images/member-placeholder.svg'"
+            />
+            <div class="member-info">
+              <div>
+                <p class="member-name-zh">蔡易翔</p>
+                <p class="member-name-en">Yi-Siang Tsai</p>
+              </div>
+              <div class="member-actions">
+                <a
+                  class="member-email"
+                  href="mailto:nycuystsai.ee09@nycu.edu.tw"
+                  aria-label="Email 蔡易翔"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h16v12H4V6Z" />
+                    <path d="M4 7l8 6 8-6" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div>
+          <h3>陽明交大液晶實驗室</h3>
+          <p>Liquid Crystal Laboratory</p>
+        </div>
+        <div>
+          <h4>聯絡資訊</h4>
+          <p>新竹市大學路1001號田家炳大樓417室</p>
+          <p>yilin@nycu.edu.tw</p>
+          <p>03-5712121 #56376</p>
+          <p>03-5716631</p>
+        </div>
+      </div>
+      <p class="copyright">
+        © 2026 Liquid Crystal Laboratory. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>

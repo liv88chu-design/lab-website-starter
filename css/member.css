@@ -1,0 +1,679 @@
+﻿
+
+.members-page {
+  padding-top: 0;
+  background: var(--color-surface);
+  color: var(--color-brand-dark);
+  min-height: 100vh;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+.members-hero {
+  position: relative;
+  min-height: 200px; 
+  padding: 45px 55px 30px; 
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.96) 0%,
+      rgba(255, 255, 255, 0.86) 32%,
+      rgba(255, 255, 255, 0.48) 55%,
+      rgba(255, 255, 255, 0.08) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.7) 0%,
+      rgba(255, 255, 255, 0.28) 48%,
+      rgba(255, 255, 255, 0.82) 100%
+    ),
+    url("../images/memberBackground.png");
+  background-size: cover;
+  background-position: center right;
+  border-bottom: 1px solid rgba(var(--color-brand-dark-rgb), 0.08);
+}
+
+.members-hero-content {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.members-hero-content::before {
+  display: none;
+}
+
+.members-hero-content span,
+.members-hero-content .eyebrow {
+  display: block;
+  color: var(--color-brand-dark);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 7px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.members-hero-content h1 {
+  color: var(--color-brand-dark);
+  font-size: clamp(44px, 5vw, 60px);
+  line-height: 1.15;
+  letter-spacing: 8px;
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.members-hero-content p {
+  max-width: 600px;
+  color: var(--color-muted);
+  font-size: 17px;
+  line-height: 2;
+  font-weight: 500;
+}
+
+
+.members-hero .hero-slide,
+.members-hero-overlay {
+  display: none;
+}
+
+/* =========================
+   Main Container
+========================= */
+
+.members-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 42px 64px 72px;
+}
+
+/* =========================
+   Section Title
+========================= */
+
+.member-section-title {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-brand-dark);
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 30px 0 18px;
+  padding: 0;
+  background: transparent;
+  text-align: left;
+}
+
+.member-section-title::before {
+  content: "";
+  width: 3px;
+  height: 28px;
+  background: var(--color-brand-dark);
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+
+.member-more,
+.members-more,
+.view-all,
+.view-all-link,
+.member-view-all,
+.member-section-title + .center,
+.members-section .center {
+  display: none !important;
+}
+
+
+
+.professor-layout,
+.professor-grid {
+  display: grid !important;
+  grid-template-columns: 1.25fr 0.95fr !important;
+  gap: 28px !important;
+  align-items: stretch;
+  margin-bottom: 36px;
+}
+
+.professor-layout .professor-card,
+.professor-grid .professor-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.professor-card {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 20px;
+  align-items: stretch;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(var(--color-brand-dark-rgb), 0.1);
+  border-radius: 10px;
+  box-shadow: 0 18px 38px rgba(var(--color-brand-dark-rgb), 0.08);
+  margin-bottom: 0;
+}
+
+.professor-card img {
+  width: 170px;
+  height: 100%;
+  min-height: 230px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  background: var(--color-bg-soft);
+}
+
+.professor-info {
+  position: relative;
+  min-width: 0;
+  padding: 14px 20px 2px 0;
+}
+
+.professor-info h3 {
+  display: inline-block;
+  color: var(--color-brand-dark);
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 800;
+  border-bottom: none;
+  margin: 0 0 12px;
+}
+
+.professor-info h3 small,
+.professor-info .title {
+  margin-left: 8px;
+  font-size: 15px;
+  color: var(--color-brand);
+  font-weight: 700;
+}
+
+.professor-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--color-bg-soft);
+  color: var(--color-brand-dark);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-left: 12px;
+}
+
+.professor-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 26px;
+  margin: 4px 0 18px;
+  color: var(--color-text);
+  font-size: 14px;
+}
+
+.professor-contact a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.professor-contact a:hover {
+  color: var(--color-brand-dark);
+}
+
+.professor-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(var(--color-brand-dark-rgb), 0.11);
+  margin: 14px 0 16px;
+}
+
+.profile-table {
+  display: block;
+}
+
+.profile-row {
+  display: grid;
+  grid-template-columns: 68px minmax(0, 1fr);
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--color-muted);
+  margin-bottom: 7px;
+}
+
+.profile-row span {
+  color: var(--color-brand-dark);
+  font-weight: 800;
+}
+
+.profile-row p {
+  min-width: 0;
+  margin: 0;
+  word-break: break-word;
+}
+
+.profile-row a {
+  color: var(--color-brand-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-all;
+}
+
+.profile-row ul,
+.professor-research {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.profile-row li,
+.professor-research li {
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+
+
+.member-grid,
+.alumni-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 26px;
+  margin: 0 0 38px;
+}
+
+.member-card,
+.alumni-photo-card {
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid rgba(var(--color-brand-dark-rgb), 0.08);
+  border-radius: 7px;
+  box-shadow: 0 14px 28px rgba(var(--color-brand-dark-rgb), 0.08);
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.member-card:hover,
+.alumni-photo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 34px rgba(var(--color-brand-dark-rgb), 0.13);
+}
+
+.member-card img,
+.alumni-photo-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1.08;
+  object-fit: cover;
+  display: block;
+  background: var(--color-bg-soft);
+}
+
+.member-info,
+.alumni-photo-card .member-info {
+  display: block;
+  padding: 12px 14px 14px;
+  margin-top: 0;
+}
+
+.member-name-zh,
+.alumni-photo-card .member-name-zh {
+  color: var(--color-brand-dark);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.45;
+  margin: 0 0 4px;
+}
+
+.member-name-en,
+.alumni-photo-card .member-name-en {
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.55;
+  margin: 0;
+}
+.member-card,
+.alumni-photo-card {
+  position: relative;
+}
+
+.member-info {
+  position: relative;
+  min-height: 72px;
+  padding-right: 48px;
+}
+
+.member-email {
+  display: flex;
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ink);
+  font-size: 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.member-email:hover {
+  color: var(--color-brand-dark);
+  background: var(--color-bg-soft);
+  transform: translateY(-3px);
+}
+
+.member-email:active {
+  transform: translateY(0);
+}
+
+.member-email::after {
+  content: "Email";
+  position: absolute;
+  right: 0;
+  bottom: 42px;
+  padding: 4px 8px;
+  background: var(--color-brand-dark);
+  color: var(--color-surface);
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(4px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.member-email:hover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.member-actions {
+  display: block;
+}
+
+
+.alumni-divider {
+  height: 1px;
+  background: rgba(var(--color-brand-dark-rgb), 0.1);
+  margin: 8px 0 30px;
+}
+
+
+
+.members-page + .site-footer {
+  margin-top: 0;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 1180px) {
+  .members-section {
+    padding-left: 36px;
+    padding-right: 36px;
+  }
+
+  .professor-layout,
+  .professor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+  }
+
+  .professor-card {
+    grid-template-columns: 145px 1fr;
+    gap: 16px;
+  }
+
+  .professor-card img {
+    width: 145px;
+    height: 215px;
+  }
+
+  .professor-info {
+    padding: 18px 16px 18px 0;
+  }
+
+  .professor-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .profile-row {
+    grid-template-columns: 62px minmax(0, 1fr);
+    gap: 8px;
+    font-size: 12px;
+    line-height: 1.65;
+  }
+
+  .member-grid,
+  .alumni-photo-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .members-hero {
+    min-height: 280px;
+    padding: 56px 24px 44px;
+    background-position: center;
+  }
+
+  .members-hero-content h1 {
+    font-size: 42px;
+    letter-spacing: 5px;
+  }
+
+  .members-hero-content p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .members-section {
+    padding: 32px 24px 56px;
+  }
+
+  .member-section-title {
+    font-size: 22px;
+    margin-top: 28px;
+  }
+
+  
+  .professor-layout,
+  .professor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+  }
+
+  .professor-card {
+    grid-template-columns: 120px 1fr;
+    gap: 14px;
+  }
+
+  .professor-card img {
+    width: 120px;
+    height: 190px;
+  }
+
+  .professor-info {
+    padding: 16px 14px 16px 0;
+  }
+
+  .professor-info h3 {
+    font-size: 18px;
+  }
+
+  .profile-row {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 7px;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .profile-row ul,
+  .professor-research {
+    display: block;
+  }
+
+  .profile-row li,
+  .professor-research li {
+    white-space: normal;
+    margin-bottom: 4px;
+  }
+
+  .member-grid,
+  .alumni-photo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+
+@media (max-width: 720px) {
+  .professor-layout,
+  .professor-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .professor-card {
+    grid-template-columns: 1fr;
+  }
+
+  .professor-card img {
+    width: 100%;
+    height: 260px;
+  }
+
+  .professor-info {
+    padding: 22px;
+  }
+
+  .professor-info h3 {
+    font-size: 22px;
+  }
+
+  .profile-row {
+    grid-template-columns: 72px minmax(0, 1fr);
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 640px) {
+  .members-hero {
+    min-height: auto;
+    padding: 48px 22px 40px;
+  }
+
+  .members-hero-content h1 {
+    font-size: 36px;
+    letter-spacing: 4px;
+  }
+
+  .members-hero-content span,
+  .members-hero-content .eyebrow {
+    letter-spacing: 5px;
+  }
+
+  .members-hero-content p {
+    max-width: 100%;
+  }
+
+  .member-grid,
+  .alumni-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .member-grid,
+  .alumni-photo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.email-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.email-list a {
+  display: block;
+}
+
+.professor-column {
+  min-width: 0;
+}
+
+.professor-column .member-section-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.professor-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 22px;
+  align-items: start;
+  margin-bottom: 8px;
+}
+
+.professor-contact-grid .profile-row {
+  margin-bottom: 7px;
+}
+
+.email-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  line-height: 1.45;
+}
+
+.email-list a {
+  display: block;
+}
+
+.professor-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 250px;
+  margin: 0 0 12px;
+}
+
+.professor-title-row h3 {
+  margin: 0;
+}
+
+.professor-cv-link {
+  position: relative;
+  top: -4px;
+  color: var(--color-brand-dark);
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 2px;
+  white-space: nowrap;
+}
+
+.professor-cv-link:hover {
+  color: var(--color-brand);
+}
+

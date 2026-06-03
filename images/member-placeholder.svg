@@ -1,0 +1,6 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#f2f2f2"/>
+  <circle cx="250" cy="190" r="78" fill="#c9cfd6"/>
+  <path d="M120 420c18-88 76-132 130-132s112 44 130 132" fill="#c9cfd6"/>
+  <text x="250" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#294b68">LC Lab</text>
+</svg>
